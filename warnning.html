@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>WARNING</title>
+<style>
+body {
+  margin:0;
+}
+.box {
+  position:fixed;
+  padding:15px 20px;
+  background:#fff;
+  border:3px solid #d93025;
+  font-size:18px;
+  font-family: Arial, sans-serif;
+  z-index:9999;
+}
+button {
+  position:fixed;
+  top:20px;
+  left:20px;
+  padding:10px 16px;
+  font-size:14px;
+}
+</style>
+<script>
+function start(){
+  setInterval(()=>{
+    const d = document.createElement("div");
+    d.className = "box";
+    d.innerText = "⚠ WARNING";
+    d.style.top = Math.random() * 90 + "%";
+    d.style.left = Math.random() * 90 + "%";
+    document.body.appendChild(d);
+  }, 300);
+}
+</script>
+</head>
+<body>
+<button onclick="start()">CLICK</button>
+</body>
+</html>
